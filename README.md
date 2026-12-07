@@ -1,59 +1,49 @@
-# TechMart — AWS Cloud Monitoring and Performance Analytics
+# AWS Cloud Monitoring – TechMart
 
-AWS cloud monitoring and performance analytics project using Amazon CloudWatch, Apache JMeter, Auto Scaling, and cost optimization.
+## Project Overview
 
-## Overview
+An academic cloud computing portfolio project exploring scalable AWS infrastructure, performance monitoring, load testing, and cost optimization for a fictional e-commerce company.
 
-TechMart is a portfolio project for monitoring a cloud-hosted e-commerce application on AWS. The goal is to detect performance problems early, scale capacity automatically when demand rises, and keep cloud costs under control — without over-provisioning.
+## Project Objectives
 
-This repository is a work in progress. It is private until the final version is reviewed and approved.
+* Explore scalable and highly available cloud infrastructure.
+* Monitor application performance using Amazon CloudWatch.
+* Evaluate application workloads using Apache JMeter.
+* Analyze response times, throughput, and error rates.
+* Identify opportunities for cloud cost optimization.
 
-## What this project covers
+## Technologies
 
-- **Monitoring with Amazon CloudWatch**
-  - Metrics: CPU utilization, memory utilization, disk I/O, network latency, request count, error rate, and response time
-  - CloudWatch dashboards for application and infrastructure health
-  - CloudWatch alarms to alert on threshold breaches
-  - CloudWatch Logs for application and system logs
+* Amazon Web Services (AWS)
+* Amazon EC2
+* Amazon CloudWatch
+* Amazon RDS
+* Amazon CloudFront
+* Amazon SNS
+* AWS Auto Scaling
+* Elastic Load Balancing
+* Apache JMeter
 
-- **Performance testing with Apache JMeter**
-  - Load tests that simulate normal traffic and peak traffic
-  - Test plans for key user journeys, such as browsing, searching, and checkout
-  - Results used to set realistic alarm thresholds and scaling policies
+## Performance Analysis
 
-- **Auto Scaling**
-  - Auto Scaling groups that add capacity when demand rises and remove it when demand falls
-  - Scaling policies based on CloudWatch metrics, such as CPU utilization
-  - Health checks so unhealthy instances are replaced automatically
+The academic case study examines application performance under normal and peak traffic conditions, infrastructure scalability, database availability, and estimated operating costs.
 
-- **Cost optimization**
-  - Right-sizing instances based on observed utilization, not guesses
-  - Using on-demand capacity for baseline traffic and scaling out only for peaks
-  - Storage tiering and cleanup of unused resources
-  - AWS Budgets and Cost Explorer to track spend against the plan
+## Skills Demonstrated
 
-## Project structure
+* Cloud architecture and monitoring
+* Performance and KPI analysis
+* Load testing concepts
+* Cloud cost analysis
+* Infrastructure scalability
+* Technical documentation
 
-```
-.
-├── README.md
-├── cloudwatch/        # Dashboards, alarms, and log configuration (to be added)
-├── jmeter/            # JMeter test plans and test results (to be added)
-├── autoscaling/       # Auto Scaling and infrastructure configuration (to be added)
-└── docs/              # Cost optimization notes and architecture diagrams (to be added)
-```
+## Project Status
 
-## Status
-
-- Repository created: private
-- README: added
-- CloudWatch dashboards and alarms: to be added
-- JMeter test plans: to be added
-- Auto Scaling configuration: to be added
-- Cost optimization analysis: to be added
+Academic portfolio project in development. Independent testing and validation are planned.
 
 ## Author
 
-Emmanuel Emedeke — Aspiring Data Analyst | SQL, Python, Tableau | ETL & Machine Learning Projects
+Emmanuel Emedeke
 
-GitHub: https://github.com/emmanuel-data-csv
+Master of Science in Data Analytics
+University of Maryland Global Campus
