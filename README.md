@@ -28,6 +28,36 @@ An academic cloud computing portfolio project exploring scalable AWS infrastruct
 
 The academic case study examines application performance under normal and peak traffic conditions, infrastructure scalability, database availability, and estimated operating costs.
 
+## AWS Architecture
+
+![TechMart AWS Architecture](architecture/aws-architecture.png)
+
+## CloudWatch Monitoring
+
+![CloudWatch Dashboard](screenshots/cloudwatch-dashboard.png)
+
+## Performance Testing
+
+### Normal Load – 10 Concurrent Users
+
+![JMeter Normal Load](screenshots/jmeter-normal-load.jpg)
+
+### Peak Load – 38 Concurrent Users
+
+![JMeter Peak Load](screenshots/jmeter-peak-load.png)
+
+### Peak-Load Monitoring
+
+![CloudWatch Peak Load](screenshots/cloudwatch-peak-load.png)
+
+## Infrastructure Scalability
+
+![Automatic Scaling](screenshots/auto-scaling.png)
+
+## Database High Availability
+
+![RDS Failover](screenshots/rds-failover.png)
+
 ## Skills Demonstrated
 
 * Cloud architecture and monitoring
